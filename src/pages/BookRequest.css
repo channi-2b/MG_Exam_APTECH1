@@ -1,0 +1,59 @@
+.book-form {
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.book-form h1 {
+    margin-bottom: 20px;
+}
+
+.book-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.book-form input,
+.book-form textarea {
+    width: 50%;
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #000000;
+    box-sizing: border-box;
+}
+
+.book-form input:focus,
+.book-form textarea:focus {
+    outline: 2px solid #FFD700;
+}
+
+.book-form button {
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.book-form .submitted-feedback {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.book-form button {
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #000000;
+    color: #FFD700;
+    border: 1px solid #FFD700;
+    font-weight: bold;
+}
+
+.book-form button:hover {
+    background-color: #222222;
+}

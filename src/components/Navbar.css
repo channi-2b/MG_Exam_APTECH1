@@ -1,0 +1,21 @@
+.navbar {
+    background-color: #000000;
+}
+
+.navbar-brand {
+    color: #FFD700 !important;
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #FFD700 !important;
+    text-decoration: underline;
+}
+
+.navbar-nav .nav-link.active {
+    color: #FFD700 !important;
+    text-decoration: underline;
+}

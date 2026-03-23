@@ -1,0 +1,51 @@
+.event-form {
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.event-form h1 {
+    margin-bottom: 20px;
+}
+
+.event-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.event-form input,
+.event-form textarea {
+    width: 50%;
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #000000;
+    box-sizing: border-box;
+}
+
+.event-form input:focus,
+.event-form textarea:focus {
+    outline: 2px solid #FFD700;
+}
+
+.event-form button {
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.event-form button {
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #000000;
+    color: #FFD700;
+    border: 1px solid #FFD700;
+    font-weight: bold;
+}
+
+.event-form button:hover {
+    background-color: #222222;
+}
